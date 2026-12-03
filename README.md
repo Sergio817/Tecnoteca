@@ -24,7 +24,7 @@ _Pendiente_
 
 ## 3 · Seguridad
 
-**Responsable:** Keitor Vasquez Moran
+**Responsable:** Angie Segura
 
 En esta sección estará:
 
@@ -52,6 +52,6 @@ _Pendiente_
 |--------|---------|---------|--------------|
 | 2 | Red | | |
 | 2 | Servidores | | |
-| 2 | Seguridad | | |
+| 2 | Seguridad | Angie Segura | READM.md y su RSS |
 | 2 | Copias de seguridad | | |
 | 2 | Soporte a usuarios | | |"# Tecnoteca" 
