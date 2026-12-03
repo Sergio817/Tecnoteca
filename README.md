@@ -8,7 +8,15 @@ apartado; el scrum master lo pega aquí.
 
 ## 1 · Red
 
-_Pendiente_
+**Responsable:** María Camila Echavarría
+
+En esta sección estará:
+
+- Los equipos que forman parte de la red
+- La ubicación de cada equipo
+- El estado de cada equipo
+
+Más información: [Redes informáticas](https://es.wikipedia.org/wiki/Red_de_computadoras)
 
 ## 2 · Servidores
 
