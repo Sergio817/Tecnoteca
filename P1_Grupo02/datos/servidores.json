@@ -1,0 +1,30 @@
+{
+  "seccion": "Servidores",
+  "responsable": "Sergio Márquez",
+  "servidores": [
+    {
+      "id": 1,
+      "nombre": "Servidor de comunicaciones internas",
+      "servicio": "comunicaciones",
+      "estado": "operativo"
+    },
+    {
+      "id": 2,
+      "nombre": "Servidor de base de datos relacional",
+      "servicio": "almacenamiento de datos",
+      "estado": "operativo"
+    },
+    {
+      "id": 3,
+      "nombre": "Servidor de respaldo secundario",
+      "servicio": "copias de seguridad",
+      "estado": "parado"
+    },
+    {
+      "id": 4,
+      "nombre": "Servidor de autenticación central",
+      "servicio": "gestión de identidades",
+      "estado": "en mantenimiento"
+    }
+  ]
+}

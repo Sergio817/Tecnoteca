@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Seguridad · Angie Segura -->
+<rss version="2.0">
+ <channel>
+ <title>tecnoteca · Seguridad</title>
+ <link>https://tecnoteca/inventario</link>
+ <description>Novedades de la sección Seguridad</description>
+ <language>es</language>
+  <item>
+ <title>Actualización crítica de firmware en routers de oficina</title>
+ <link>https://tecnoteca/inventario/1</link>
+ <description>Se ha aplicado el parche de seguridad v4.2 para corregir una vulnerabilidad de acceso remoto.</description>
+ <pubDate>Thu, 26 Nov 2026 10:00:00 +0100</pubDate>
+ </item>
+ <item>
+ <title>Auditoría de cifrado en portátiles corporativos</title>
+ <link>https://tecnoteca/inventario/2</link>
+ <description>Completada la verificación de BitLocker y claves de recuperación en los nuevos equipos asignados.</description>
+ <pubDate>Thu, 26 Nov 2026 10:15:00 +0100</pubDate>
+ </item>
+ <item>
+ <title>Baja y borrado seguro de servidores obsoletos</title>
+ <link>https://tecnoteca/inventario/3</link>
+ <description>Finalizado el sanitizado certificado de discos duros antes de su retirada del inventario físico.</description>
+ <pubDate>Thu, 26 Nov 2026 10:30:00 +0100</pubDate>
+ </item>
+ </channel>
+</rss>

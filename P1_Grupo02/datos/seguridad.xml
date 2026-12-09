@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Seccion Seguridad Angie Segura -->
+<inventario xmlns="https://NOMBRE-DE-VUESTRA-EMPRESA.example/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Seguridad">
+  <aut:firma>
+    <aut:nombre>Angie Segura</aut:nombre>
+    <aut:fecha>2026-11-07</aut:fecha>
+  </aut:firma>
+  <elemento id="1">
+    <nombre>CAMBIA</nombre>
+    <tipo>CAMBIA</tipo>
+    <estado>CAMBIA</estado>
+  </elemento>
+  <elemento id="2">
+    <nombre>CAMBIA</nombre>
+    <tipo>CAMBIA</tipo>
+    <estado>CAMBIA</estado>
+  </elemento>
+  <elemento id="3">
+    <nombre>CAMBIA</nombre>
+    <tipo>CAMBIA</tipo>
+    <estado>CAMBIA</estado>
+  </elemento>
+  <elemento id="4">
+    <nombre>CAMBIA</nombre>
+    <tipo>CAMBIA</tipo>
+    <estado>CAMBIA</estado>
+  </elemento>
+</inventario>

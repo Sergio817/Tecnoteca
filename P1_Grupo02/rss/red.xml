@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Red · Camila Echavarria -->
+
+<rss version="2.0">
+    <channel>
+        <title>Red informatica</title>
+        <link>https://tecnoteca.example/red</link>
+        <description>Novedades sobre los equipos de la red informatica</description>
+        <language>es</language>
+
+        <item>
+            <title>Router TP-Link operativo</title>
+            <link>https://tecnoteca.example/red/1</link>
+            <description>El Router TP-Link de la oficina principal se encuentra operativo.</description>
+            <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Antena wifi en mantenimiento</title>
+            <link>https://tecnoteca.example/red/2</link>
+            <description>La antena wifi del pasillo de la segunda planta se encuentra en mantenimiento.</description>
+            <pubDate>Thu, 03 Dec 2026 09:15:00 +0100</pubDate>
+        </item>
+
+        <item>
+            <title>Router secundario caido</title>
+            <link>https://tecnoteca.example/red/3</link>
+            <description>El router secundario de la oficina de administracion se encuentra caido.</description>
+            <pubDate>Thu, 03 Dec 2026 09:30:00 +0100</pubDate>
+        </item>
+    </channel>
+</rss>

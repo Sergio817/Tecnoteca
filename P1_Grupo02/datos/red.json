@@ -1,0 +1,33 @@
+{
+  "seccion": "Red",
+  "responsable": "Camila Echavarria",
+  "equipos": [
+    {
+      "id": 1,
+      "nombre": "Router TP-Link",
+      "ubicacion": "Oficina principal",
+      "estado": "operativo"
+    },
+
+    {
+      "id": 2,
+      "nombre": "Switch de red",
+      "ubicacion": "Sala de informatica",
+      "estado": "operativo"
+    },
+
+    {
+      "id": 3,
+      "nombre": "Antena WIFI",
+      "ubicacion": "Pasillo segunda planta",
+      "estado": "mantenimiento"
+    },
+
+    {
+      "id": 4,
+      "nombre": "Router secundario",
+      "ubicacion": "Oficina de administracion",
+      "estado": "caido"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Copias de seguridad · Keitor Vasquez Moran -->
+<rss version="2.0">
+    <channel>
+        <title>Tecnoteca · Copias de seguridad</title>
+        <link>https://tecnoteca.example/copias</link>
+        <description>Novedades de la sección de copias de seguridad</description>
+        <language>es</language>
+        <item>
+            <title>Hecha la copia de la base de datos de clientes</title>
+            <link>https://tecnoteca.example/copias/1</link>
+            <description>La copia diaria de la base de datos de clientes ya está guardada en la nube.</description>
+            <pubDate>Thu, 03 Dec 2026 09:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Copia del correo de los empleados</title>
+            <link>https://tecnoteca.example/copias/2</link>
+            <description>El correo de los empleados se ha copiado en el servidor NAS.</description>
+            <pubDate>Wed, 02 Dec 2026 18:30:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Facturas y contabilidad en el disco externo</title>
+            <link>https://tecnoteca.example/copias/3</link>
+            <description>Ya está hecha la copia semanal de las facturas y la contabilidad en el disco externo.</description>
+            <pubDate>Tue, 01 Dec 2026 12:15:00 +0100</pubDate>
+        </item>
+    </channel>
+</rss>

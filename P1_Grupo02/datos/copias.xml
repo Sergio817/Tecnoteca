@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Copias de seguridad · Keitor Vasquez Moran -->
+<inventario xmlns="https://tecnoteca.example/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Copias de seguridad">
+  <aut:firma>
+    <aut:nombre>Keitor Vasquez Moran</aut:nombre>
+    <aut:fecha>2026-11-08</aut:fecha>
+  </aut:firma>
+  <copia id="1">
+    <contenido>base de datos de clientes</contenido>
+    <frecuencia>diaria</frecuencia>
+    <destino>nube</destino>
+  </copia>
+  <copia id="2">
+    <contenido>facturas y contabilidad</contenido>
+    <frecuencia>semanal</frecuencia>
+    <destino>disco externo</destino>
+  </copia>
+  <copia id="3">
+    <contenido>correo de los empleados</contenido>
+    <frecuencia>diaria</frecuencia>
+    <destino>servidor NAS</destino>
+  </copia>
+  <copia id="4">
+    <contenido>configuración de los equipos de red</contenido>
+    <frecuencia>mensual</frecuencia>
+    <destino>disco externo</destino>
+  </copia>
+</inventario>

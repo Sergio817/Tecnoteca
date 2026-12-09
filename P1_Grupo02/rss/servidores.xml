@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de SERVIDORES · Sergio Marquez -->
+<rss version="2.0">
+ <channel>
+ <title>Tecnoteca · Servidores</title>
+ <link>https://tecnoteca.example/servidores</link>
+ <description>Novedades de la seccion servidores</description>
+ <language>es</language>
+ <item>
+ <title>Nueva actualizacion</title>
+ <link>https://tecnoteca.example/servidores/1</link>
+ <description>El servidor se ha actualizado a una nueva version</description>
+ <pubDate>Thu, 03 Dec 2026 09:06:07 +0100</pubDate>
+ </item>
+ <!-- aqui van los otros dos item -->
+ <item>
+ <title>Advertencia de ataque</title>
+ <link>https://tecnoteca.example/servidores/2</link>
+ <description>El servidor esta sufiendo un ataque</description>
+ <pubDate>Mon, 07 Dec 2026 11:03:45 +0100</pubDate>
+ </item>
+ <item>
+ <title>Servidor reiniciandose</title>
+ <link>https://tecnoteca.example/servidores/3</link>
+ <description>El servidor se esta reiniciando</description>
+ <pubDate>Wed, 09 Dec 2026 06:01:07 +0100</pubDate>
+ </item>
+ </channel>
+</rss>

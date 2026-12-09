@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Servidores · Sergio Márquez -->
+<inventario xmlns="https://tecnoteca.example/inventario"
+            xmlns:aut="https://tecnoteca/autoria"
+            seccion="Servidores">
+  <aut:firma>
+    <aut:nombre>Sergio Márquez</aut:nombre>
+    <aut:fecha>2026-11-08</aut:fecha>
+  </aut:firma>
+  <servidor id="1">
+    <nombre>Servidor de comunicaciones internas</nombre>
+    <servicio>comunicaciones</servicio>
+    <estado>operativo</estado>
+  </servidor>
+  <servidor id="2">
+    <nombre>Servidor de base de datos relacional</nombre>
+    <servicio>almacenamiento de datos</servicio>
+    <estado>operativo</estado>
+  </servidor>
+  <servidor id="3">
+    <nombre>Servidor de respaldo secundario</nombre>
+    <servicio>copias de seguridad</servicio>
+    <estado>parado</estado>
+  </servidor>
+  <servidor id="4">
+    <nombre>Servidor de autenticación central</nombre>
+    <servicio>gestión de identidades</servicio>
+    <estado>en mantenimiento</estado>
+  </servidor>
+</inventario>

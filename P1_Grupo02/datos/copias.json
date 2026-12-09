@@ -1,0 +1,30 @@
+{
+  "seccion": "Copias de seguridad",
+  "responsable": "Keitor Vasquez Moran",
+  "copias": [
+    {
+      "id": 1,
+      "contenido": "base de datos de clientes",
+      "frecuencia": "diaria",
+      "destino": "nube"
+    },
+    {
+      "id": 2,
+      "contenido": "facturas y contabilidad",
+      "frecuencia": "semanal",
+      "destino": "disco externo"
+    },
+    {
+      "id": 3,
+      "contenido": "correo de los empleados",
+      "frecuencia": "diaria",
+      "destino": "servidor NAS"
+    },
+    {
+      "id": 4,
+      "contenido": "configuración de los equipos de red",
+      "frecuencia": "mensual",
+      "destino": "disco externo"
+    }
+  ]
+}

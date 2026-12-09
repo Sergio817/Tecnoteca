@@ -1,0 +1,30 @@
+{
+  "seccion": "Seguridad",
+  "responsable": "Angie Segura",
+  "elementos": [
+    {
+      "id": 1,
+      "nombre": "Cortafuegos principal",
+      "tipo": "cortafuegos",
+      "estado": "activo"
+    },
+    {
+      "id": 2,
+      "nombre": "Proteccion antivirus de equipos",
+      "tipo": "antivirus",
+      "estado": "activo"
+    },
+    {
+      "id": 3,
+      "nombre": "Control de acceso al sistema de ventas",
+      "tipo": "control de acceso",
+      "estado": "activo"
+    },
+    {
+      "id": 4,
+      "nombre": "Proteccion de red Wi-Fi corporativa",
+      "tipo": "seguridad de red",
+      "estado": "activo"
+    }
+  ]
+}

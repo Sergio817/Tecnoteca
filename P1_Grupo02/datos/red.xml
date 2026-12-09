@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Red · Camila Echavarria-->
+<inventario xmlns="https://tecnoteca.example/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Red">
+  <aut:firma>
+    <aut:nombre>Camila Echavarria</aut:nombre>
+    <aut:fecha>2026-11-08</aut:fecha>
+  </aut:firma>
+
+  <equipo id="1">
+    <nombre>Router TP-Link</nombre>
+    <ubicacion>Oficina principal</ubicacion>
+    <estado>operativo</estado>
+  </equipo>
+
+  <equipo id="2">
+    <nombre>Switch de red</nombre>
+    <ubicacion>Sala de informatica</ubicacion>
+    <estado>operativo</estado>
+  </equipo>
+
+  <equipo id="3">
+    <nombre>Antena wifi</nombre>
+    <ubicacion>Pasillo segunda planta</ubicacion>
+    <estado>mantenimiento</estado>
+  </equipo>
+
+  <equipo id="4">
+    <nombre>Router secundario</nombre>
+    <ubicacion>Oficina de administracion</ubicacion>
+    <estado>caido</estado>
+  </equipo>
+</inventario>

@@ -1,0 +1,30 @@
+{
+  "seccion": "Soporte a usuarios",
+  "responsable": "TU NOMBRE Y APELLIDO",
+  "puestos": [
+    {
+      "id": 1,
+      "nombre": "CAMBIA",
+      "ubicacion": "CAMBIA",
+      "estado": "CAMBIA"
+    },
+    {
+      "id": 2,
+      "nombre": "CAMBIA",
+      "ubicacion": "CAMBIA",
+      "estado": "CAMBIA"
+    },
+    {
+      "id": 3,
+      "nombre": "CAMBIA",
+      "ubicacion": "CAMBIA",
+      "estado": "CAMBIA"
+    },
+    {
+      "id": 4,
+      "nombre": "CAMBIA",
+      "ubicacion": "CAMBIA",
+      "estado": "CAMBIA"
+    }
+  ]
+}

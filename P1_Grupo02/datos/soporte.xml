@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sección Soporte a usuarios · TU NOMBRE Y APELLIDO -->
+<inventario xmlns="https://NOMBRE-DE-VUESTRA-EMPRESA.example/inventario"
+            xmlns:aut="https://lmsgi.example/autoria"
+            seccion="Soporte a usuarios">
+  <aut:firma>
+    <aut:nombre>TU NOMBRE Y APELLIDO</aut:nombre>
+    <aut:fecha>AAAA-MM-DD</aut:fecha>
+  </aut:firma>
+  <puesto id="1">
+    <nombre>CAMBIA</nombre>
+    <ubicacion>CAMBIA</ubicacion>
+    <estado>CAMBIA</estado>
+  </puesto>
+  <puesto id="2">
+    <nombre>CAMBIA</nombre>
+    <ubicacion>CAMBIA</ubicacion>
+    <estado>CAMBIA</estado>
+  </puesto>
+  <puesto id="3">
+    <nombre>CAMBIA</nombre>
+    <ubicacion>CAMBIA</ubicacion>
+    <estado>CAMBIA</estado>
+  </puesto>
+  <puesto id="4">
+    <nombre>CAMBIA</nombre>
+    <ubicacion>CAMBIA</ubicacion>
+    <estado>CAMBIA</estado>
+  </puesto>
+</inventario>
