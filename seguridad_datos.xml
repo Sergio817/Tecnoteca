@@ -8,23 +8,23 @@
     <aut:fecha>2026-11-07</aut:fecha>
   </aut:firma>
   <elemento id="1">
-    <nombre>CAMBIA</nombre>
-    <tipo>CAMBIA</tipo>
-    <estado>CAMBIA</estado>
+    <nombre>Cortafuegos principal</nombre>
+    <tipo>Seguridad de red</tipo>
+    <estado>Activo</estado>
   </elemento>
   <elemento id="2">
-    <nombre>CAMBIA</nombre>
-    <tipo>CAMBIA</tipo>
-    <estado>CAMBIA</estado>
+    <nombre>Protección antivirus de equipos</nombre>
+    <tipo>Software de seguridad</tipo>
+    <estado>Activo</estado>
   </elemento>
   <elemento id="3">
-    <nombre>CAMBIA</nombre>
-    <tipo>CAMBIA</tipo>
-    <estado>CAMBIA</estado>
+    <nombre>Control de acceso al sistema de ventas</nombre>
+    <tipo>Control de acceso</tipo>
+    <estado>Activo</estado>
   </elemento>
   <elemento id="4">
-    <nombre>CAMBIA</nombre>
-    <tipo>CAMBIA</tipo>
-    <estado>CAMBIA</estado>
+    <nombre>Protección de red Wi-Fi corporativa</nombre>
+    <tipo>Seguridad inalámbrica</tipo>
+    <estado>Activo</estado>
   </elemento>
 </inventario>
