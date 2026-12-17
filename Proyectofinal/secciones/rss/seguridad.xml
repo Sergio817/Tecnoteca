@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal RSS de Seguridad · Angie Segura -->
+<rss version="2.0">
+  <channel>
+    <title>Tecnoteca · Seguridad</title>
+    <link>https://tecnoteca.example/seguridad</link>
+    <description>Alertas, parches y novedades del departamento de ciberseguridad</description>
+    <language>es</language>
+
+    <item>
+      <title>Actualización crítica: Parche de seguridad v4.2</title>
+      <link>https://tecnoteca.example/seguridad/1</link>
+      <description>Se ha publicado un parche urgente para corregir una vulnerabilidad en el servidor de autenticación. Aplicar antes del viernes.</description>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Alerta de phishing: Campaña detectada en correos internos</title>
+      <link>https://tecnoteca.example/seguridad/3</link>
+      <description>Se han bloqueado intentos de suplantación de identidad solicitando credenciales de acceso. Reportar cualquier correo sospechoso a soporte.</description>
+      <pubDate>Thu, 03 Dec 2026 08:15:00 +0100</pubDate>
+    </item>
+
+  </channel>
+</rss>
