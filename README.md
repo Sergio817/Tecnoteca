@@ -52,6 +52,6 @@ _Pendiente_
 |--------|---------|---------|--------------|
 | 2 | Red | | |
 | 2 | Servidores | | |
-| 2 | Seguridad | Angie Segura | READM.md y su RSS |
+| 2 | Seguridad | Angie Segura | HTML con etiquetas mejores, XHTML y sus capturas del DOM |
 | 2 | Copias de seguridad | | |
 | 2 | Soporte a usuarios | | |"# Tecnoteca" 
